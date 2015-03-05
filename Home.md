@@ -11,9 +11,9 @@ Welcome to the corvina wiki!
 
 
 ### Embed:
-<EMBED 
+`<EMBED 
 SRC="tables/HPC_umc.md"
-...>
+...>`
 
 <EMBED 
 SRC="./tables/HPC_umc.md"
