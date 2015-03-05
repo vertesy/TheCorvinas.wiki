@@ -9,7 +9,13 @@ Welcome to the corvina wiki!
 
 [HOC](/Users/abelvertesy/corvina.wiki/tables/HPC_umc.md)
 
+
+### Embed:
 <EMBED 
-SRC="/Users/abelvertesy/corvina.wiki/tables/HPC_umc.md"
+SRC="tables/HPC_umc.md"
+...>
+
+<EMBED 
+SRC="./tables/HPC_umc.md"
 ...>
 
