@@ -1,0 +1,13 @@
+
+
+### Costs: Hinkley Point C vs Paks 2
+
+| Site | Planned cost (m.€) | Planned Capacity (MW) | MW / m.€ |
+| --- | --- | --- | --- |
+| [Hinkley](https://en.wikipedia.org/w/index.php?title=EPR_%28nuclear_reactor%29&oldid=686864385) | 24.5* | 3300 | 135 |
+| [Paks](https://en.wikipedia.org/wiki/Paks_Nuclear_Power_Plant#Expansion) | 12 | 2400 | 200 |
+
+
+* Revised 21/10/2015
+
+
