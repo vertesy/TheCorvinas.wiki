@@ -1,7 +1,7 @@
 # Arguments for and against nuclear power
 ==============================================
 *This compendium / essay is a private opinion, not claiming to be an unbiased
-overview. Not intended to be publicly available.*
+overview. Not intended to the general public.*
 
 *I declare not to have any financial or other interest in energy industry
 nor the Paks2 deal.*
