@@ -2,11 +2,17 @@
 
 As explained in Ref #3, TPM is only different in that it 1st normalizes for transcript length, then it normalizes with the sum of transcript counts. (instead of the sum of read counts.)
 
+Note: Math display is parsed real time, putting the equation between: 
+
+    ![equation](http://www.sciweavers.org/tex2img.php?eq=
+     &bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
+
 
 ## TPM
 
 $$TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}$$
 
+![equation](http://www.sciweavers.org/tex2img.php?eq=TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}     &bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
 
 - *i: For each gene **i***
 - *s: For each sample **s***
@@ -16,12 +22,16 @@ $$TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}$
 
 $$TotalTranscripts_e = { \sum\_{i=1}^{all\ transcripts} {10^3 * ReadCount_i \over Length_i} }$$
 
+![equation](http://www.sciweavers.org/tex2img.php?eq=TotalTranscripts_e = { \sum\_{i=1}^{all\ transcripts} {10^3 * ReadCount_i \over Length_i}&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
 
 
 ## RPKM
 
 $$FPKM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over {TotalReads_e}}$$
 
+![equation](http://www.sciweavers.org/tex2img.php?eq=FPKM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over {TotalReads_e}}&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
+     
+     
 ## Question: how does RSEM know the transcript length?
 
 
