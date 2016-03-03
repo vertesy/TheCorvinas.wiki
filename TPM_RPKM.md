@@ -1,0 +1,37 @@
+# TPM and RPKM
+
+As explained in Ref #3, TPM is only different in that it 1st normalizes for transcript length, then it normalizes with the sum of transcript counts. (instead of the sum of read counts.)
+
+
+## TPM
+
+$$TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}$$
+
+
+- *i: For each gene **i***
+- *s: For each sample **s***
+- ***TotalTranscripts** stands for read counts normalized for transcript length.* 
+<br><br>
+
+
+$$TotalTranscripts_e = { \sum\_{i=1}^{all\ transcripts} {10^3 * ReadCount_i \over Length_i} }$$
+
+
+
+## RPKM
+
+$$FPKM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over {TotalReads_e}}$$
+
+## Question: how does RSEM know the transcript length?
+
+
+
+
+
+#### Sources 
+
+1. [Nextgenetics](blog.nextgenetics.net/?e=total number of tags)
+- [Incorrect Gist](https://gist.github.com/johnstantongeddes/6925426)
+- [Explanation on rna-seqblog](http://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/)
+- [Lior Parchers talk](https://youtu.be/5NiFibnbE8o?t=1833)
+	- [Lior Parchers blog](https://liorpachter.wordpress.com/2014/04/30/estimating-number-of-transcripts-from-rna-seq-measurements-and-why-i-believe-in-paywall/)
