@@ -12,7 +12,7 @@ Note: Math display is parsed real time, putting the equation between:
 
 $$TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}$$
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}     &bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
+![equation](http://www.sciweavers.org/tex2img.php?eq=TPM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over TotalTranscripts_e}&fc=Black&im=jpg&fs=12&ff=arev&edit=)
 
 - *i: For each gene **i***
 - *s: For each sample **s***
