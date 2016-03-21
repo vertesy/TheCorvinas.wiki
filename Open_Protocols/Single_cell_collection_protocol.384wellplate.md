@@ -8,4 +8,4 @@
 - Quickly spin down the plates again (15 sec, up to 1500 RPM) so that aqueous part goes below the vapor lock layer.
 - Put and keep plates on block of dry ice.
 
-### Cell collection layout![layout 384wp](images/384_template_1349px_collection.jpg)
+### Cell collection layout![layout 384wp](images/wp284_collection.png)
