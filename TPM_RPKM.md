@@ -30,7 +30,16 @@ $$FPKM_i = {10^3 * ReadCount_i \over Length_i} * {10^6 \over {TotalReads_e}}$$
      
 ## Question: how does RSEM know the transcript length?
 
+- It estimates it for each sample separately: problematic for SC-data!!
 
+## RSEM's FPKM-TPM relation
+
+$$FPKM_i = {10^3 \over l_{bar} * TPM_i}$$
+
+$$  l_{bar} = {\sum_i TPM_i \over 10^6 * EffectiveLength_i} $$
+
+
+[Source: Dewey Lab](http://deweylab.biostat.wisc.edu/rsem/rsem-calculate-expression.html)
 
 
 
