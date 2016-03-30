@@ -17,13 +17,13 @@
 
 ![](BudapestAirportPassangerCounts_Dep.barplot.pdf)
 
-![](Reports/BUD_Airport/BudapestAirportPassangerCounts_Dep.barplot.png)
+![](Reports/Hungary/BUD_Airport/BudapestAirportPassangerCounts_Dep.barplot.png)
 
 ### Pre-Malev-Default levels recovered by 2014
 
 ![](BudapestAirportPassangerCounts_Dep_2.barplot.pdf)
 
-![](Reports/BUD_Airport/BudapestAirportPassangerCounts_Dep_2.barplot.png)
+![](Reports/Hungary/BUD_Airport/BudapestAirportPassangerCounts_Dep_2.barplot.png)
 
 ####  BudapestAirportPassangerCounts_Dep
 
@@ -35,7 +35,7 @@
 
 ![](AnnualChange_in_passangers_at_BUD_counts.barplot.pdf)
 
-![](Reports/BUD_Airport/AnnualChange_in_passangers_at_BUD_counts.barplot.png)
+![](Reports/Hungary/BUD_Airport/AnnualChange_in_passangers_at_BUD_counts.barplot.png)
 
 ####  AnnualChange_in_passangers_at_BUD_counts
 
