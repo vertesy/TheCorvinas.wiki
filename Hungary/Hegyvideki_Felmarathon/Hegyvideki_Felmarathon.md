@@ -7,6 +7,11 @@
 
 ## Utvonal (21.2 km)
 
+510 m szint  
+
+
+<iframe frameBorder="0" src="http://www.wikiloc.com/wikiloc/spatialArtifacts.do?event=view&id=12997706&measures=on&title=on&near=off&images=on&maptype=S" width="500" height="700"></iframe><div style="background-color:#fff;color:#777;#font-size:11px;line-height:12px;">Powered by <a style="color:#06d;#font-size:11px;line-height:12px;" target="_blank" href="http://www.wikiloc.com">Wikiloc</a></div>
+
 ![Utvonal](http://snag.gy/mUsZy.jpg)
 
 
