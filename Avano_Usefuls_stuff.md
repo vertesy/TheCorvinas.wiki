@@ -12,3 +12,12 @@ http://stackoverflow.com/a/14966246
 #### Actually worked on OS X 10.11.4
 
 `cp /Applications/Adobe\ InDesign\ CC\ 2015/Resources/pdfl/Resource/Fonts/AdobePiStd.otf /Library/Fonts/`
+
+
+
+<br><br><br><br><br><br>
+## SeqData: How to find your sequencing data in the weird named folders?
+
+`ls -lhtr foldertrunk?suffix`  
+? is for wildcard
+

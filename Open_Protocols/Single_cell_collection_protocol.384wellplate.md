@@ -8,6 +8,16 @@
 - Quickly spin down the plates again (15 sec, up to 1500 RPM) so that aqueous part goes below the vapor lock layer.
 - Put and keep plates on block of dry ice.
 
+### Storage and transport
+
+1. Instead of using plastic foils to seal the 384 well plates. we should use aluminium ones, that I will provide for next time. The plastic ones have a tendency to fall off when they are frozen at very low temperatures. 
+
+2. Also, the plate should be deeper in the dry ice , so that 20% is below and 70% is above. The quantity was more plentiful. 
+
+
+
+
+
 ### Cell collection layout
 ![layout 384wp](Open_Protocols/images/wp284_collection.png)
 ![layout 384wp](images/wp284_collection.png)
