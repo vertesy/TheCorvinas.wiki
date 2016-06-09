@@ -1,13 +1,14 @@
-# Transport of Samples for RNA experiments
 
 1. Cells should be ***in*** dry ice (or colder) every second.
 
 ### The styrofoam box
 
-1. A box sized for 2kg can take dry ice sufficient for 24h transport.
+1. A box sized for 2kg can take dry ice sufficient for 24h transport (~25*25*25cm or bigger).
 2. Use boxes with at least with 3cm, or better 5 cm thick walls.
-3. Preferentially boxes with an intercalating lid (see pic)
+3. Preferentially boxes with an lid that has intercalating grooves (see fig below). 
 
+![groove](images/Intercalting Grooves.png)
+![groove](/Users/abelvertesy/Github_repos/TheCorvinas.wiki/images/Intercalting Grooves.png)
 
 ### Filling the box
 
