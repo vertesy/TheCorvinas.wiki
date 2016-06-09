@@ -7,8 +7,8 @@
 2. Use boxes with at least with 3cm, or better 5 cm thick walls.
 3. Preferentially boxes with an lid that has intercalating grooves (see fig below). 
 
-![groove](images/Intercalting Grooves.png)
-![groove](/Users/abelvertesy/Github_repos/TheCorvinas.wiki/images/Intercalting Grooves.png)
+![](images/Intercalting Grooves.png)
+![](/Users/abelvertesy/Github_repos/TheCorvinas.wiki/images/Intercalting Grooves.png)
 
 ### Filling the box
 
