@@ -3,7 +3,7 @@
 
 ### The styrofoam box
 
-1. A box sized for 2kg can take dry ice sufficient for 24h transport (~25*25*25cm or bigger).
+1. A box sized for 2kg can take dry ice sufficient for 24h transport (~25 x 25 x 25cm or bigger).
 2. Use boxes with at least with 3cm, or better 5 cm thick walls.
 3. Preferentially boxes with an lid that has intercalating grooves (see fig below). 
 
