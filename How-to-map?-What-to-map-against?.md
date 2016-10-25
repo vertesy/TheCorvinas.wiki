@@ -16,7 +16,7 @@ Lower or upper case does not matter.
 
 ## What to map against?
 
-1. You can map against the full genome. Do this if you think the (3' gene) annotation is not so good.
+1. You can map against the full genome. Do this if you think the (3') transcript or gene annotation is not so good.
 - List of transcripts that you got from somewhere.
      - If it contains multiple isoforms / gene variants / haplotype you ***should not map uniquely***
 - Generate the transcriptome as described in: (Reference_Generation)[https://github.com/vertesy/TheCorvinas/wiki/Reference_Generation]
