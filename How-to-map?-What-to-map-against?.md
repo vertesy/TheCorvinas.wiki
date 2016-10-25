@@ -4,7 +4,7 @@
       - Here I will call it `reference.fa`
 - You need to ***index*** it with the following command: `path/to/bwa -index path/to/your/reference.fa` or `bwa -index path/to/your/reference.fa`
      - This will generate a lot of files next to `reference.fa` that BWA will use
-- Once `reference.fa` is indexed, start mapping  with BWA. 
+- Once `reference.fa` is indexed, start mapping  with BWA. [See below](https://github.com/vertesy/TheCorvinas/wiki/How-to-map%3F-What-to-map-against%3F#an-example-bash-script-that-you-can-submit-for-mapping)
 
 
 #### The fasta format is an iteration of a header line `>name` and the actual sequence `ATT....`
