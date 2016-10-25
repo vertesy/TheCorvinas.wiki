@@ -27,11 +27,11 @@ Lower or upper case does not matter.
  
 
 
-
 ## An Example bash script that you can submit for mapping
 
-
 ### Create MapThese.sh with the following content: 
+
+In the terminal you submit like this: `qsub  path/to/MapThese.sh`
 
 ```
 #! /bin/bash
