@@ -1,5 +1,11 @@
 
+The UMI distribution in the poly T stretch containing unmapped reads is very weird, and non uniform, unlike mapped reads
+
+>> of course what actually matters, is how is this distribution in the rescued-polyT-trimmed reads, I did not do this.
+
 ### UMI distribution in Mapped reads
+The code only works on custom .sam files!
+
 `grep  "TTTTTTTTTTTTT"  VER1420-01_AHCLC2AFXX_S1_cbc.sam | awk '{if ($2==4) print $0}' | cut -f1 | sed 's/:/\t/g' | cut -f9 | sort | uniq -c | sort -nr > UMI_distr_in_unmapped_reads_w_13ormore_Ts.tsv`
 
     225 GGGG
