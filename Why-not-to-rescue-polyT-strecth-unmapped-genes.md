@@ -1,5 +1,5 @@
 
-### Mapped reads
+### UMI distribution in Mapped reads
 `grep  "TTTTTTTTTTTTT"  VER1420-01_AHCLC2AFXX_S1_cbc.sam | awk '{if ($2==4) print $0}' | cut -f1 | sed 's/:/\t/g' | cut -f9 | sort | uniq -c | sort -nr > UMI_distr_in_unmapped_reads_w_13ormore_Ts.tsv`
 
     225 GGGG
@@ -21,7 +21,7 @@
      27 TATT
      27 GTTT
      27 GCGG
-### Unmapped reads
+### UMI distribution in Unmapped reads
 
 `grep  "TTTTTTTTTTTTT"  VER1420-01_AHCLC2AFXX_S1_cbc.sam | awk '{if ($2==4) print $0}' | cut -f1 | sed 's/:/\t/g' | cut -f9 | sort | uniq -c | sort -nr > UMI_distr_in_unmapped_reads_w_13ormore_Ts.tsv`
 
