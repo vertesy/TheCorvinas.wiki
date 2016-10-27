@@ -87,4 +87,4 @@ By this:
 - We are over-counting in these 3 cases but that over-counting is still magnitudes below under-counting in all other cases. (any base in any UMI is still preferentially sequenced as a G)
 - A technicality, but it could yield more than 256 UMIs in highly expressed genes. Our pipeline counts for 256 in this case.
 
-Our pipeline will count this
+
