@@ -73,7 +73,11 @@ GGTG     44
 66 /(3471) / (1/256) = 4.9
 53 /(3471) / (1/256) = 3.9
 ```
-##### Random expectation would be (1/256) = 0.39% 
+Random expectation would be (1/256) = 0.39% 
+225 /(3471) =  6.48%
 
-This means we are missing (225 /(3471) - (1/256) ) * 100 = 6.09%
+#### This means we are missing 6.48 - 0.39  = 6.09% of our transcript counts!
+
+I suggest we correct for it by randomly converting a base at least in the `GGGG` (& maybe in `TGGG` and `GGGT`) to an H, marking a non-G in the [extended IUPAC alphabet](http://www.bioinformatics.org/sms/iupac.html).
+
 
