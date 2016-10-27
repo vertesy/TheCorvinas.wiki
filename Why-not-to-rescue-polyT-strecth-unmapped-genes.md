@@ -50,3 +50,30 @@ The code only works on custom .sam files!
     144 TTGT
  etc.
 
+
+
+## Correct for under counted UMIs
+
+ ```
+     Top Counts
+GGGG    225
+GGGT     66
+TGGG     59
+TTTG     53
+TTGG     47
+GGTG     44
+```
+##### Random expectation would be (1/256) * 3471 = 13.5 counts per UMI (in this SAM file).
+
+
+# GGGG UMI occurence is 16.6 fold above random expectation
+
+```
+225 /(3471) / (1/256) = 16.6
+66 /(3471) / (1/256) = 4.9
+53 /(3471) / (1/256) = 3.9
+```
+##### Random expectation would be (1/256) = 0.39% 
+
+This means we are missing (225 /(3471) - (1/256) ) * 100 = 6.09%
+
