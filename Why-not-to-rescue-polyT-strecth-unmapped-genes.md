@@ -73,8 +73,8 @@ GGTG     44
 66 /(3471) / (1/256) = 4.9
 53 /(3471) / (1/256) = 3.9
 ```
-Random expectation would be (1/256) = 0.39% 
-225 /(3471) =  6.48%
+Random expectation would be (1/256) = 0.39%.
+`GGGG` is 225 /(3471) =  6.48% frequent.
 
 #### This means we are missing 6.48 - 0.39  = 6.09% of our transcript counts!
 
