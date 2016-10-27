@@ -21,7 +21,7 @@
      27 TATT
      27 GTTT
      27 GCGG
-
+ etc.
 
 ### UMI distribution in Unmapped reads
 
@@ -42,5 +42,5 @@
     155 GGGA
     146 TTGG
     144 TTGT
-    ...
+ etc.
 
