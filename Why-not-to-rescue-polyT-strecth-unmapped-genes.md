@@ -66,7 +66,7 @@ GGTG     44
 ##### Random expectation would be (1/256) * 3471 = 13.5 counts per UMI (in this SAM file).
 
 
-# GGGG UMI occurence is 16.6 fold above random expectation
+#### GGGG UMI occurence is 16.6 fold above random expectation
 
 ```
 225 /(3471) / (1/256) = 16.6
