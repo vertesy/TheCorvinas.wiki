@@ -7,8 +7,10 @@
 
 As compared to previous, we got
 
-- 20% more unique transcripts (obviously less if oversequenced)
-- mapping speed is roughly double 
-- 39% smaller coutt (= TranscriptCount) table in file size (reading in R takes less time and memory)
 - Everything is in clean, concise python scripts
+- 20% more unique transcripts (obviously less if oversequenced)
+- mapping speed takes 7 minute for an average celSEQ library
+- The whole pipeline takes around 15 min
+- 48% smaller coutt (= TranscriptCount) table in file size (reading in R takes less time and memory)
+- no `.sai` files generated
 - More robust execution & less parameters to specify
