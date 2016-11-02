@@ -23,11 +23,11 @@ It is a 1-click conversion from raw sequencing data to count tables
     - 17% by using BWA mem (by Anna)
     - 3% from rescuing 1-mismatch barcodes: only for BC-s that are  at least 3 Hamming away  (P.Lijnzaad, implemented by Anna)
 - Additional 20% more unique transcripts, if you add the mitochondrial transcriptome (not just genome) (by Abel)
-    - Added to mouse and human transcriptomes, and used by default.
+    - Added to mouse and human transcriptomes, and used by default. Find them under `/hpc/hub_oudenaarden/gene_models/human_gene_models/hg19_mito` and `/hpc/hub_oudenaarden/gene_models/mouse_gene_models/mm10_eGFP_mito`
     - Any ref can be specified by adding the `-ref=path/to/ref.fa`. 
           -Remember that the reference should be indexed by typing `bwa index path/to/ref.fa`
     - The human and mouse mitochondrial transcriptomes can be used separately too, they are under 
-`/hpc/hub_oudenaarden/gene_models/human_gene_models/Homo_sapiens.GRCh38.all.MITO.fa`
+`/hpc/hub_oudenaarden/gene_models/human_gene_models/Homo_sapiens.GRCh38.all.MITO.fa` and `/hpc/hub_oudenaarden/gene_models/mouse_gene_models/Mus_musculus.GRCm38.ALL.MITO.fa`
 
 ### Faster
 
