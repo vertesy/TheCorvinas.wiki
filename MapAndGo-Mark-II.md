@@ -34,7 +34,7 @@ It is a 1-click conversion from raw sequencing data to count tables
 - The whole pipeline *takes less than half the time.*
 - Mapping speed takes 7 minute for an average celSEQ library
 
-### Else
+#### Other improvements
 
 - 45% smaller coutt (= .TranscriptCount.tsv now) table in file size (reading in R takes less time and memory) due to rounding `:-)`
 - No `.sai` files generated
