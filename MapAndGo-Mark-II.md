@@ -45,7 +45,7 @@ It is a 1-click conversion from raw sequencing data to count tables
 
 ## Steps it automates
 
-1. Unzipping up everything
+1. Unzipping everything
 - Concatenation of lanes
 - Extracting read and UMI info from R1.fastq and adding it into R2.fastq
 - Removal of cells with invalid CBC-s (cell barcodes) or UMI-s with `N`-s
