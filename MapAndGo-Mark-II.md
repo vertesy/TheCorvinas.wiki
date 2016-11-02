@@ -59,4 +59,10 @@ It is a 1-click conversion from raw sequencing data to count tables
 
 [See unresolved issues](https://github.com/vertesy/TheCorvinas/milestone/4)
 
+## Credits
 
+See the header of individual scripts, but the 2 core scripts were written by Anna Alemany, and Thom de Hoog wrote the original script. Philipp, Thanasis, Mauro and Lennart for Ideas.
+
+### Thanks and Enjoy!
+
+...& let me know if it does not work for you.
