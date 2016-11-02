@@ -55,3 +55,8 @@ It is a 1-click conversion from raw sequencing data to count tables
 
 
 
+## Known issues
+
+[See unresolved issues](https://github.com/vertesy/TheCorvinas/milestone/4)
+
+
