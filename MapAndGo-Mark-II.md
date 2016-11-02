@@ -17,7 +17,7 @@ It is a 1-click conversion from raw sequencing data to count tables
 - Now it handles both CELseq1 and CELseq2 libraries
 - CellID number, cell barcode (cbc) and UMI are in each *read's name* in a separate field: easy statistics by `grep`-ing on your .fastq files for a certain cell, UMI, etc.
 
-### More mappability
+#### More mappability
 
 - 20% more unique transcripts (obviously less if oversequenced)
     - 17% by using BWA mem (by Anna)
@@ -29,7 +29,7 @@ It is a 1-click conversion from raw sequencing data to count tables
     - The human and mouse mitochondrial transcriptomes can be used separately too, they are under 
 `/hpc/hub_oudenaarden/gene_models/human_gene_models/Homo_sapiens.GRCh38.all.MITO.fa` and `/hpc/hub_oudenaarden/gene_models/mouse_gene_models/Mus_musculus.GRCm38.ALL.MITO.fa`
 
-### Faster
+#### Faster
 
 - The whole pipeline *takes less than half the time.*
 - Mapping speed takes 7 minute for an average celSEQ library
