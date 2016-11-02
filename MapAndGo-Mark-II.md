@@ -61,7 +61,7 @@ It is a 1-click conversion from raw sequencing data to count tables
 
 ## Credits
 
-See the header of individual scripts, but the 2 core scripts were written by Anna Alemany, and Thom de Hoog wrote the original script. Philipp, Thanasis, Mauro and Lennart for Ideas.
+See the header of individual scripts, but the 2 core scripts were written by Anna Alemany, and Thom de Hoog wrote the original mapping automator script. Thanks to Philipp, Thanasis, Mauro and Lennart for ideas.
 
 ### Thanks and Enjoy!
 
