@@ -66,10 +66,9 @@ Economies of electrical power generation
     Hungary. 
     
     - "Beginning this year, Russia will grant Hungary an interest-only loan
-     at an annual rate of 
-       -  3.9%. Once construction is completed in 2026
-      (or presumably even if it isn’t), the principal balance will be amortized 
-      over 21 years, with an interest rate of 
+     at an annual rate of:
+
+       -  3.9%. Once construction is completed in 2026 (or presumably even if it isn’t), the principal balance will be amortized over 21 years, with an interest rate of 
        -  4.5% for the first seven years, 
        -  4.8% for the next seven, and 
        -  4.95% for the final seven."
@@ -167,7 +166,7 @@ price and consumer prices.
     around nuclear capacity of 10\*PAKS will go offline in the time
     frame of 2025-2035. This will push energy prices upwards, unless the countries invest significantly in electricity generation.  [See Fig, own data collection from public data].
 
-| Site    | Net cap. [MW]   | Start | Scheduled Shutdown | Expected Shutdown [yr] |           |
+|         | Site    | Net cap. [MW]   | Start | Scheduled Shutdown | Expected Shutdown [yr] |
 |---------|-----------------|-------|--------------------|------------------------|-----------|
 | SK      | Bohunice v3-4   | 940   | 1984               | -                      | 2025      |
 |         | Mochovce        | 870   | 1998               | -                      | 2060      |
