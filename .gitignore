@@ -1,2 +1,6 @@
 # MacOS Files
 .DS_STORE
+
+*.tsv
+
+Hungary/Budapest_Belgrade_Railway/tmp.tsv.md
