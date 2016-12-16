@@ -1,3 +1,5 @@
+
+
 ## Issue: Adobe Illustrator cannot open R's output characters
 
 
@@ -14,10 +16,26 @@ http://stackoverflow.com/a/14966246
 `cp /Applications/Adobe\ InDesign\ CC\ 2015/Resources/pdfl/Resource/Fonts/AdobePiStd.otf /Library/Fonts/`
 
 
+## Links
+- [A screen ruler](http://www.piliapp.com/actual-size/cm-ruler/)
+
+
+#### How to Embed:
+`<EMBED 
+SRC="tables/HPC_umc.md"
+...>`
+
+<EMBED 
+SRC="./tables/HPC_umc.md"
+...>
+
+
 
 <br><br><br><br><br><br>
 ## SeqData: How to find your sequencing data in the weird named folders?
 
 `ls -lhtr foldertrunk?suffix`  
 ? is for wildcard
+
+
 
