@@ -2,18 +2,10 @@
 A library of various information & scripts 
 
 
-#### Links
-- [A screen ruler](http://www.piliapp.com/actual-size/cm-ruler/)
-- [Different Queues on the HPC](https://github.com/vertesy/TheCorvinas/wiki/tables/HPC_umc.md)
-- [Paks 2 NPP Project analysis based on public information](https://github.com/vertesy/TheCorvinas/wiki/Paks2)
+#### [CodeAndRoll](https://github.com/vertesy/TheCorvinas/blob/master/R/CodeAndRoll.md) - A utility function library for R
 
+[Report problems](https://github.com/vertesy/TheCorvinas/issues/new?milestone=CodeAndRoll)
 
-#### How to Embed:
-`<EMBED 
-SRC="tables/HPC_umc.md"
-...>`
+#### [DatabaseLinker](https://github.com/vertesy/TheCorvinas/blob/master/R/DatabaseLinkeR.md) - Easier lookup of genes & proteins in various databases via your browser
 
-<EMBED 
-SRC="./tables/HPC_umc.md"
-...>
-
+[Report problems](https://github.com/vertesy/TheCorvinas/issues/new?milestone=DatabaseLinke.R)
