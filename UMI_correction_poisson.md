@@ -16,3 +16,7 @@ Imagine:
 ### Asking the reverse question to extrapolate the number of original mRNA molecules from the number of UMI:
 
 - You could ask the reverse question: I see 20 different UMI in 25 reads, how many UMI were there?
+
+>>> This is what we do in when we convert reads to transcript-counts.
+
+Read more about the [mapping process](https://github.com/vertesy/TheCorvinas/wiki/MapAndGo-Mark-II).
