@@ -1,13 +1,18 @@
 ## Poisson Correction of UMI observation
 
+### The Number of UMI-s is not linearly correlated with the reads. 
+`Why?`
+
+Imagine:
 
 - Sampling marbles from a box
 - marbles are of 256 colors
 - In **sampling with repacement**, what is the chance that you see
 	- 20 different UMI in 20 reads?
 	- 200 different UMI in 200 reads?
+	
+- It is going to be less: you will start pulling the same color more than once...
+	
+### Asking the reverse question to extrapolate the number of original mRNA molecules from the number of UMI:
 
-	
-- What is the expected nr of unique UMIs seen in 200 reads? (you will start pulling the same ones more than once)
-	
 - You could ask the reverse question: I see 20 different UMI in 25 reads, how many UMI were there?
