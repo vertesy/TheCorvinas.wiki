@@ -25,3 +25,8 @@
 
 
 
+## Relative image links (in a wiki)
+
+*ignore : https://github.com/vertesy/TheCorvinas/wiki/*
+
+add the full path from this point to a `.png` image (no pdf).
