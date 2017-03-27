@@ -40,7 +40,7 @@ round(10^(summary(log10_TranscriptLength.hg19)))
       
 
 
-![log10_TranscriptLength.hist.pdf](Biology/Sequencing/C_elegans_reference_transcriptome_statistics/Basedistr.png)
+![log10_TranscriptLength.hist.pdf](Biology/Sequencing/C_elegans_reference_transcriptome_statistics/log10_TranscriptLength.hist.pdf)
 
 
 
@@ -96,7 +96,7 @@ MarkDown_Table_writer_DF_RowColNames(zz)
 
 ### Base Frequencies in the transcripts
 
-![](Basedistr.png)
+![](Biology/Sequencing/C_elegans_reference_transcriptome_statistics/Basedistr.png)
 
 
 ### Code to calculate Base Frequencies
