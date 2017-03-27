@@ -40,7 +40,7 @@ round(10^(summary(log10_TranscriptLength.hg19)))
       
 
 
-![log10_TranscriptLength.hist.pdf](Biology/Sequencing/C_elegans_reference_transcriptome_statistics/log10_TranscriptLength.hist.pdf)
+![log10_TranscriptLength.hist.pdf](Biology/Sequencing/C_elegans_reference_transcriptome_statistics/log10_TranscriptLength.hist.png)
 
 
 
