@@ -34,12 +34,15 @@ whist(log10_TranscriptLength.hg19, breaks = 50, vline = log10(c(1977,2234)))
 round(10^(summary(log10_TranscriptLength.hg19)))
 
 ```
- Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+
+     Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
       3     655    1099     948    1750   56624 
       
-      
-![log10_TranscriptLength.hist.pdf](log10_TranscriptLength.hist.pdf)
-![log10_TranscriptLength.hist.pdf](log10_TranscriptLength.hist.png)
+
+
+![log10_TranscriptLength.hist.pdf](Biology/Sequencing/C_elegans_reference_transcriptome_statistics/Basedistr.pdf)
+
+
 
 ####  Small gene name categories (length < 10)
 
