@@ -1,7 +1,7 @@
 # Budapest Airport Annual Passanger Counts
 
-# source("/Users/abelvertesy/Github_repos/TheCorvinas.wiki/Hungary/BUD_Airport/BUD_Airport_passanger_counts.R")
-setup_MarkdownReports(OutDir = "/Users/abelvertesy/Github_repos/TheCorvinas.wiki/Hungary/BUD_Airport", fname = "BUD_Airport_passanger_counts", append = F)
+# source("~/Github_repos/TheCorvinas.wiki/Hungary/BUD_Airport/BUD_Airport_passanger_counts.R")
+setup_MarkdownReports(OutDir = "~/Github_repos/TheCorvinas.wiki/Hungary/BUD_Airport", fname = "BUD_Airport_passanger_counts", append = F)
 
 llprint("# Budapest Airport Annual Passanger Counts")
 llprint("[source: ksh](statinfo.ksh.hu/Statinfo/haViewer.jsp)")
