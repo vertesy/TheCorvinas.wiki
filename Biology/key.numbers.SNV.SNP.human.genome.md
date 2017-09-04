@@ -15,9 +15,39 @@ The [human genome](https://en.wikipedia.org/wiki/Human_genome) is 6469.66 Mb tot
 
 
 
-#### Variation in SNP density
+SNPs basically fall into Intergenic regions, Intron and UTRs
 
-##### Per chromosome
+
+
+```mermaid
+
+graph TD
+     id2(" ")
+     SNPs == 61% ==> Intergenic
+     SNPs --32%--> Introns
+     SNPs -. 5.65% .-> UTRs
+     SNPs -. 1.35% .-> All.other
+```
+
+
+
+
+
+| Variant Type           | Total No. of Variants | % Total | Average No. of Variants in individual genomes | % Total |
+| ---------------------- | --------------------- | ------- | ---------------------------------------- | ------- |
+| SNP                    | 10871465              | 100%    | 3307678                                  | 100%    |
+| Intergenic             | 6674155               | 61%     | 2054900                                  | 62%     |
+| Intragenic             | 4197310               | 39%     | 1252778                                  | 38%     |
+| Intron                 | 3473672               | 32%     | 1043427                                  | 32%     |
+| UTR                    | 614753                | 5.65%   | 18126700.00%                             | 5.48%   |
+| Splicing acceptor site | 6644                  | 0.06%   | 189800.00%                               | 0.06%   |
+| Splicing donor site    | 1547                  | 0.01%   | 39800.00%                                | 0.01%   |
+| Coding domain          | 79762                 | 0.73%   | 1879600.00%                              | 0.57%   |
+| Synonymous             | 36538                 | 0.34%   | 961200.00%                               | 0.29%   |
+| Non-synonymous         | 43224                 | 0.40%   | 918400.00%                               | 0.28%   |
+| Missense               | 42549                 | 0.39%   | 908200.00%                               | 0.27%   |
+| Indels                 | 2815215               | 25.90%  | 42108800.00%                             | 12.73%  |
+| Block substitutions    | 394517                | 3.63%   | 7139800.00%                              | 2.16%   |
 
 
 
@@ -28,16 +58,6 @@ The [human genome](https://en.wikipedia.org/wiki/Human_genome) is 6469.66 Mb tot
 ## Per individual (1000 genomes project)
 
 **Source: [A map of human genome variation from population-scale sequencing](https://www.nature.com/nature/journal/v467/n7319/full/nature09534.html#supplementary-information)**
-
-
-
-#### 3 million mutations per individual
-
-|                                          | CEU       | YRI       | CHB1JPT   | Total     |
-| ---------------------------------------- | --------- | --------- | --------- | --------- |
-| Mean variant SNP sites per individual  (Low Cov) | 2,918,623 | 3,335,795 | 2,810,573 | 3,019,909 |
-| Mean variant SNP sites per individual  (TRIO) | 2,741,276 | 3,261,036 | NA        | 3,001,156 |
-| Mean variant indel sites per individual  | 354,767   | 383,200   | 347,400   | 361,669   |
 
 
 
@@ -63,6 +83,20 @@ in the LC   and HCT projects, broken down by population. (suppl). Numbers shown 
 | ----------- | ---------------------------------------- |
 | 250-300     | loss-of-function variants in annotated genes |
 | 5-100       | previously implicated in inherited disorders |
+
+
+
+#### Out of 3 million mutation sites (SNP sites) per individual
+
+> So the 20K is spread over 3M sites.
+
+
+
+|                                          | CEU       | YRI       | CHB1JPT   | Total     |
+| ---------------------------------------- | --------- | --------- | --------- | --------- |
+| Mean variant SNP sites per individual  (Low Cov) | 2,918,623 | 3,335,795 | 2,810,573 | 3,019,909 |
+| Mean variant SNP sites per individual  (TRIO) | 2,741,276 | 3,261,036 | NA        | 3,001,156 |
+| Mean variant indel sites per individual  | 354,767   | 383,200   | 347,400   | 361,669   |
 
 
 
@@ -96,7 +130,7 @@ From [Telentia 2016: Deep sequencing of 10,000 human genomes](http://www.pnas.or
 
 ## Relative SNV frequencies
 
-
+1000 genomes project : 10^-8^ mutation per base →  6469660000*10e-8 = 646 novel per individual from the previous generations  
 
 
 
@@ -186,3 +220,8 @@ From [Telentia 2016: Deep sequencing of 10,000 human genomes](http://www.pnas.or
 
 
 
+1. Shen, H. *et al.* Comprehensive Characterization of Human Genome Variation by High Coverage Whole-Genome Sequencing of Forty Four Caucasians. *PLoS One* **8,** (2013).
+
+
+2. Durbin, R. M. *et al.* A map of human genome variation from population-scale sequencing. *Nature* **467,** 1061–1073 (2010).
+3. Telenti, A. *et al.* Deep Sequencing of 10 , 000 Human Genomes a a. *PNAS* (2016). doi:10.1101/061663
