@@ -15,6 +15,7 @@
 ### LINE 1 is mainly expressed at the 2 cell stage, but stays on up to 8 cell stage (see primary data)
 
 ![Grow.2017.LINE](Grow.2017.LINE.png)
+![Grow.2017.LINE](Transposable.and.repetitive.elements.LINE/Grow.2017.LINE.png)
 
 
 
@@ -23,6 +24,7 @@
 
 
 ![Jachowitz](Jachowitz.png)
+![Jachowitz](Transposable.and.repetitive.elements.LINE/Jachowitz.png)
 
 
 
@@ -34,6 +36,7 @@
 #### Non LTR-transposons are polyadenilated therefore possibly detectable by CELseq
 
 ![img](Figure-1-Transposable-element-classification-and-molecular-structure-LTR-transposons-or.png)
+![img](Transposable.and.repetitive.elements.LINE/Figure-1-Transposable-element-classification-and-molecular-structure-LTR-transposons-or.png)
 
 
 
@@ -44,6 +47,7 @@
 
 
 ![img](fmicb-04-00028-g001.jpg)
+![img](Transposable.and.repetitive.elements.LINE/fmicb-04-00028-g001.jpg)
 
 
 
@@ -55,10 +59,12 @@
 - except plants and frogs
 
 ![img](1-s2.0-S0147619X12000844-gr1.jpg)
+![img](Transposable.and.repetitive.elements.LINE/1-s2.0-S0147619X12000844-gr1.jpg)
 
 - transposon content is tingly variable within related taxa
 
 ![img](drozi.F1.large.jpg)
+![img](Transposable.and.repetitive.elements.LINE/drozi.F1.large.jpg)
 
 
 
