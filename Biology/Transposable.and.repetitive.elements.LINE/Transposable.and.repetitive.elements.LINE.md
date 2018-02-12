@@ -28,16 +28,16 @@
 ![Jachowitz](Biology/Transposable.and.repetitive.elements.LINE/Jachowitz.png)
 
 > Figure 1 LINE-1 elements are highly expressed in the early stages of mouse preimplantation development. (a) Schematic of the full-length LINE-1
-Tf family member L1spa. RT, reverse transcriptase; EN, endonuclease. (b) TaqMan-based RT–qPCR analysis showing relative expression of Af, Gf
-and Tf L1 families (representative of full-length young LINE-1) and of Orf2 (the most conserved region of LINE-1) at the indicated stages.
-Data from 3 independent experiments containing pools of 10 embryos per stage are shown as ΔCt values normalized to Gapdh and averaged.
-Center line, median; whiskers, range. Statistical analysis: ANOVA with Tukey post hoc test, *P < 0.05, **P < 0.01, ***P < 0.001. mESC, mouse
-ES cell. (c) RNA FISH with probes for Orf1 and Orf2 at different stages. Images are maximal z projections of confocal sections of single nuclei.
-n, number of nuclei analyzed. DAPI, nuclear stain. (d) ORF1p immunostaining at the indicated developmental stages. Images are maximal
-z projections of confocal sections of single embryos. n, number of embryos analyzed. (e) Schematic of TALE binding along LINE-1. (f) In silico
-predictions of the number of binding sites within monomer, Orf1 and Orf2 LINE-1 regions for TALEs specific for LINE-1 (no off targets predicted).
-(g) Visualization of HA-tagged TALE-L1 proteins in 2-cell-stage embryos by immunostaining. Right, DNA FISH for LINE-1 in a nucleus of a
-noninjected embryo, highlighting its nuclear localization. n, number of nuclei examined. Scale bars, 10 μm.
+ f family member L1spa. RT, reverse transcriptase; EN, endonuclease. (b) TaqMan-based RT–qPCR analysis showing relative expression of Af, Gf
+ nd Tf L1 families (representative of full-length young LINE-1) and of Orf2 (the most conserved region of LINE-1) at the indicated stages.
+ ata from 3 independent experiments containing pools of 10 embryos per stage are shown as ΔCt values normalized to Gapdh and averaged.
+ enter line, median; whiskers, range. Statistical analysis: ANOVA with Tukey post hoc test, *P < 0.05, **P < 0.01, ***P < 0.001. mESC, mouse
+ S cell. (c) RNA FISH with probes for Orf1 and Orf2 at different stages. Images are maximal z projections of confocal sections of single nuclei.
+ , number of nuclei analyzed. DAPI, nuclear stain. (d) ORF1p immunostaining at the indicated developmental stages. Images are maximal
+  projections of confocal sections of single embryos. n, number of embryos analyzed. (e) Schematic of TALE binding along LINE-1. (f) In silico
+ redictions of the number of binding sites within monomer, Orf1 and Orf2 LINE-1 regions for TALEs specific for LINE-1 (no off targets predicted).
+ g) Visualization of HA-tagged TALE-L1 proteins in 2-cell-stage embryos by immunostaining. Right, DNA FISH for LINE-1 in a nucleus of a
+ oninjected embryo, highlighting its nuclear localization. n, number of nuclei examined. Scale bars, 10 μm.
 
 Zoom in:
 
@@ -46,7 +46,7 @@ Zoom in:
 
 ## Structure of transposable elements
 
-
+/hpc/hub_oudenaarden/Abel/MPE/
 
 #### Non LTR-transposons are polyadenilated therefore possibly detectable by CELseq
 
