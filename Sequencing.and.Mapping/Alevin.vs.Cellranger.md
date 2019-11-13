@@ -3,7 +3,7 @@
 
 
 ## Motivation
-While almost everything (88.7%) maps confidently to the genome, less than half of those are mapping confidently to the transcriptome
+In our latest experiment, we got a somewhat surprising result. While most reads (88.7%) maps confidently to the genome, less than half of those are mapping confidently to the transcriptome
 
 <img src="Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/image-20191113155739339.png" alt="image-20191113155739339" style="zoom:50%;" />
 
