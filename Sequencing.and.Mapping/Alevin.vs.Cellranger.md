@@ -28,7 +28,7 @@ Chromium v3 scRNA from human brain organoids, duplicate, sequenced on NovaSeq SP
 
 ### Import into R
 1. Cellranger: imported per Seurat tutorial
-2. Alevin: imported to R in this [tutorial](https://combine-lab.github.io/alevin-tutorial/2018/running-alevin/)) returns ensembl IDs in format like "ENSG00000215910.7".
+2. Alevin: imported to R in this [tutorial](https://combine-lab.github.io/alevin-tutorial/2018/running-alevin/)
 
 ## Comparison
 ####  Filtering in Seurat
@@ -38,14 +38,13 @@ Chromium v3 scRNA from human brain organoids, duplicate, sequenced on NovaSeq SP
 | min.cells 	| 10  |
 | min.features 	| 200  |
 
-![NrCellsInitial.barplot](Alevin.vs.Cellranger.assets/NrCellsInitial.barplot.png)
+![NrCellsInitial.barplot](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/NrCellsInitial.barplot.png)
 
 ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less cells in Alevin. 
 
 
 
-![NrUMIinCellsInitial.barplot](Alevin.vs.Cellranger.assets/NrUMIinCellsInitial.barplot.png)
-
+![NrUMIinCellsInitial.barplot](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/NrUMIinCellsInitial.barplot.png)
 
 
 
@@ -54,7 +53,7 @@ ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less
 
 (min UMI >200)
 
-![Increase.in.Cell.Count.barplot](Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.barplot.png)
+![Increase.in.Cell.Count.barplot](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.barplot.png)
 
 
 
@@ -62,11 +61,11 @@ ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less
 
 
 
- ![Increase.in.Cell.Count.min1000.barplot.pdf](Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.min1000.barplot.png) 
+ ![Increase.in.Cell.Count.min1000.barplot.pdf](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.min1000.barplot.png) 
 
 
 
 ### 6% less UMIs with Alevin
 
-![Increase.in.UMI.Count.in.cells.barplot](Alevin.vs.Cellranger.assets/Increase.in.UMI.Count.in.cells.barplot.png)
+![Increase.in.UMI.Count.in.cells.barplot](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Increase.in.UMI.Count.in.cells.barplot.png)
 
