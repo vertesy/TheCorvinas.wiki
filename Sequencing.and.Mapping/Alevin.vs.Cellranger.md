@@ -5,7 +5,7 @@
 ## Motivation
 While almost everything (88.7%) maps confidently to the genome, less than half of those are mapping confidently to the transcriptome
 
-<img src="Alevin.vs.Cellranger.assets/image-20191113155739339.png" alt="image-20191113155739339" style="zoom:50%;" />
+<img src="Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/image-20191113155739339.png" alt="image-20191113155739339" style="zoom:50%;" />
 
 We have wondered whether this is due to genes that are multi-mappers (mapping to multiple transcripts), and because **Alevin** is designed to deal with this issue I did a side-by-side comparison to **Cell Ranger** on two data sets.
 
