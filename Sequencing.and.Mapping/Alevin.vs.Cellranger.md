@@ -5,7 +5,7 @@
 ## Motivation
 While almost everything (88.7%) maps confidently to the genome, less than half of those are mapping confidently to the transcriptome
 
-<img src="s3.Oli.diffmedium.multiseq.R.log.assets/image-20191113155739339.png" alt="image-20191113155739339" style="zoom:50%;" />
+<img src="Alevin.vs.Cellranger.assets/image-20191113155739339.png" alt="image-20191113155739339" style="zoom:50%;" />
 
 We have wondered whether this is due to genes that are multi-mappers (mapping to multiple transcripts), and because **Alevin** is designed to deal with this issue I did a side-by-side comparison to **Cell Ranger** on two data sets.
 
@@ -38,13 +38,13 @@ Chromium v3 scRNA from human brain organoids, duplicate, sequenced on NovaSeq SP
 | min.cells 	| 10  |
 | min.features 	| 200  |
 
-![NrCellsInitial.barplot](Alevin.vs.Cellranger.assets/NrCellsInitial.barplot.pdf)
+![NrCellsInitial.barplot](Alevin.vs.Cellranger.assets/NrCellsInitial.barplot.png)
 
 ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less cells in Alevin. 
 
 
 
-![NrUMIinCellsInitial.barplot](Alevin.vs.Cellranger.assets/NrUMIinCellsInitial.barplot.pdf)
+![NrUMIinCellsInitial.barplot](Alevin.vs.Cellranger.assets/NrUMIinCellsInitial.barplot.png)
 
 
 
@@ -54,7 +54,7 @@ ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less
 
 (min UMI >200)
 
-![Increase.in.Cell.Count.barplot](Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.barplot.pdf)
+![Increase.in.Cell.Count.barplot](Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.barplot.png)
 
 
 
@@ -62,11 +62,11 @@ ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less
 
 
 
- ![Increase.in.Cell.Count.min1000.barplot.pdf](Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.min1000.barplot.pdf) 
+ ![Increase.in.Cell.Count.min1000.barplot.pdf](Alevin.vs.Cellranger.assets/Increase.in.Cell.Count.min1000.barplot.png) 
 
 
 
 ### 6% less UMIs with Alevin
 
-![Increase.in.UMI.Count.in.cells.barplot](Alevin.vs.Cellranger.assets/Increase.in.UMI.Count.in.cells.barplot.pdf)
+![Increase.in.UMI.Count.in.cells.barplot](Alevin.vs.Cellranger.assets/Increase.in.UMI.Count.in.cells.barplot.png)
 
