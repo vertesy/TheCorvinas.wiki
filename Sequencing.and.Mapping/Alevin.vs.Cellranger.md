@@ -50,6 +50,7 @@ E.g.: in alevinReport.101147 there are much less cells than in the corresponding
 
 ## Comparison of Seurat objects
 ####  Filtering in Seurat
+[From a previous mapping, not 1:1 correspondence to alevinReports]
 
 | | Value  |
 | ---| --- |
