@@ -30,7 +30,25 @@ Chromium v3 scRNA from human brain organoids, duplicate, sequenced on NovaSeq SP
 1. Cellranger: imported per Seurat tutorial
 2. Alevin: imported to R in this [tutorial](https://combine-lab.github.io/alevin-tutorial/2018/running-alevin/)
 
-## Comparison
+
+
+## Comparison of output reports
+
+[Large .html files]
+
+#### Cell Ranger
+
+[Cellranger.Reports.101146](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Reports/Cellranger.Reports.101146.html)
+[Cellranger.Reports.101147](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Reports/Cellranger.Reports.101147.html)
+
+#### Alevin
+[alevinReport.101146](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Reports/alevinReport.101146.html)
+[alevinReport.101147](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Reports/alevinReport.101147.html)
+
+**Note that they have different cell cutoffs, that affects the average gene/UMI counts.** 
+E.g.: in alevinReport.101147 there are much less cells than in the corresponding cell ranger report, thus the higher UMI/gene count (in that smaller subset of samples) is –as expected– higher.
+
+## Comparison of Seurat objects
 ####  Filtering in Seurat
 
 | | Value  |
