@@ -34,7 +34,7 @@ Chromium v3 scRNA from human brain organoids, duplicate, sequenced on NovaSeq SP
 
 ## Comparison of output reports
 
-[Large .html files]
+[Large .html files, **you need to download and reopen them**]
 
 #### Cell Ranger
 
