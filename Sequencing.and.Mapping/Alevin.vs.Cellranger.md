@@ -19,7 +19,11 @@ We have wondered whether this is due to genes that are multi-mappers (mapping to
 ## Material, Library Prep & Sequencing
 Chromium v3 scRNA from human brain organoids, duplicate, sequenced on NovaSeq SP1, [100 cycles](https://kb.10xgenomics.com/hc/en-us/articles/360004845392-Can-I-use-the-100-cycle-S1-NovaSeq-kit-for-Single-Cell-3-and-5-assays-).
 
+## How to compare?
+1. Report-level, on UMI's in identified cells
+2. Seurat-level, on the filtered singe-cell object [more stringent]
 
+As we use Seurat, 2. it is more meaningful
 
 ## Alignment with default parameters
 
@@ -87,4 +91,13 @@ ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less
 ### 6% less UMIs with Alevin
 
 ![Increase.in.UMI.Count.in.cells.barplot](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Increase.in.UMI.Count.in.cells.barplot.png)
+
+
+***
+
+## Some values from the report level comparison
+ 
+- 5-8% more genes with Alevin
+- 5-8% more genes with Alevin
+
 
