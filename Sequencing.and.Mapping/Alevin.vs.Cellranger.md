@@ -92,12 +92,3 @@ ps.: After a more stringent filtering (min 1000 UMI) than below, I even get less
 
 ![Increase.in.UMI.Count.in.cells.barplot](Sequencing.and.Mapping/Alevin.vs.Cellranger.assets/Increase.in.UMI.Count.in.cells.barplot.png)
 
-
-***
-
-## Some values from the report level comparison
- 
-- 5-8% more genes with Alevin
-- 
-
-
